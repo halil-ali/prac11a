@@ -2,6 +2,7 @@ package prac11a;
 import java.awt.Graphics;
 
 public class Test {
+   //intialise variables
    int _quantity;
    int _itemPrice;
    public static double percentageQuantityDiscount = 0.05;
